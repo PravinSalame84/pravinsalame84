@@ -28,6 +28,8 @@
 
 ---
 
+<a href="https://pravinsalame.vercel.app/">Visit My Profile</a>
+
 <table>
 <tr>
 <td width="58%" valign="top">
@@ -53,8 +55,6 @@
 
 </td>
 <td width="42%" valign="top">
-
-<a href="https://pravinsalame.vercel.app/">Visit My Profile</a>
   
 ## 🧰 Tech Stack
 
