@@ -54,6 +54,8 @@
 </td>
 <td width="42%" valign="top">
 
+<a href="https://pravinsalame.vercel.app/">Visit My Profile</a>
+  
 ## 🧰 Tech Stack
 
 <p align="center">
